@@ -1,3 +1,8 @@
+<style type="text/css">
+    .h4, h4 {
+        font-size: 15px;
+    }
+</style>
 @extends('layouts.user-profile-wide')
 
 @section('subtitle', trans('app.family_chart'))
@@ -66,6 +71,8 @@
 <h4 class="page-header">
     {{ trans('user.siblings') }}, {{ trans('user.nieces') }}, & {{ trans('user.grand_childs') }}
 </h4>
+<hr>
+<p>Data Silsilah ini di Export dari https://silsilah.al-falah.id/ pada <?php echo date('d-m-Y h:i:s'); ?></p>
 @foreach ($siblings->chunk(3) as $chunkedSiblings)
 <div class="row">
     @foreach ($chunkedSiblings as $sibling)
@@ -73,6 +80,7 @@
         @include('users.partials.chart-sibling')
     </div>
     @endforeach
+
 </div>
 @endforeach
 @endsection

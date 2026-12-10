@@ -4,9 +4,16 @@
 <div class="container">
     <div class="row">
         <div class="col-md-8 col-md-offset-2">
+
             <div class="panel panel-default">
+                
                 <div class="panel-heading">Login</div>
                 <div class="panel-body">
+                    <div class="alert alert-success">
+                    <a href="#" class="close" data-dismiss="alert" aria-label="close">&times;</a>
+                    <strong>Assalamualaikum,</strong> Selamat Datang di Applikasi Silsilah Bani Syamsul Arifin. <br>
+                    Untuk Request Username & Password Klik <a target="blank" href="https://wa.me/+6285777722101?text=Assalamualaikum,%20Saya%20mau%20request%20username%20dan%20Password%20Silsilah%20Bani%20Syamsul%20Arifin..!">di-sini.</a>
+                </div>
                     <form class="form-horizontal" role="form" method="POST" action="{{ route('login') }}">
                         {{ csrf_field() }}
 
